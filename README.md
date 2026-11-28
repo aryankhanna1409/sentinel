@@ -9,7 +9,7 @@
 
 </div>
 
-> **Stop 2 of 5 · SEE · the Bloom.** Once a machine can move, it has to see. This stop turns raw RGB and thermal frames into detections. Previous: [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot). Next: [finintel](https://github.com/aryankhanna1409/finintel). See [the whole loop](https://github.com/aryankhanna1409).
+> **Stop 2 of 5 · SEE.** Once a machine can move, it has to see. This stop turns raw RGB and thermal frames into detections. Previous: [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot). Next: [finintel](https://github.com/aryankhanna1409/finintel). See [the whole loop](https://github.com/aryankhanna1409).
 
 ---
 
@@ -166,8 +166,8 @@ Made by [Aryan Khanna](https://github.com/aryankhanna1409)
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/loop-light.svg" /><img src="assets/loop.svg" width="100%" alt="sentinel is one pour in a loop: move, see, know, act, ship" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/loop-light.svg" /><img src="assets/loop.svg" width="100%" alt="sentinel is one stop in a loop: move, see, know, act, ship" /></picture>
 
-<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five pours, from robots to AI systems.</sub>
+<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five stops, from robots to AI systems.</sub>
 
 </div>
