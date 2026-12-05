@@ -109,10 +109,11 @@ flowchart LR
 | `best.pt` / `best.onnx` | Trained detector weights (PyTorch and ONNX) |
 | `dashboard.py` | Simple live HUD: FPS and person count |
 | `tactical_dashboard.py` | Full HUD: multi-spectral modes, range, target lock, steering |
+| `sentinel_command.py` | Presentation HUD: tracking, trails, heatmap, radar, event log and the tri-spectral wall |
 | `colab code.ipynb` | End-to-end Colab workflow: setup, dataset prep, YOLO conversion |
 | `notebooks/` | Environment check and dataset download notebooks |
 | `scripts/convert_crowdhuman_to_yolo.py` | CrowdHuman `.odgt` annotations → YOLO label format |
-| `augmentation/` | Experimental style-transfer module for synthesising weather and occlusion (not part of the pipeline) |
+| `augmentation/` | Experimental style-transfer module for synthesising weather and occlusion (not part of the pipeline; tested in CI) |
 | `requirements.txt` | Python dependencies |
 
 ---
@@ -144,6 +145,8 @@ Prefer the minimal overlay?
 ```bash
 python dashboard.py
 ```
+
+For the presentation HUD, see [Sentinel Command](#sentinel-command-presentation-hud) above.
 
 ---
 
