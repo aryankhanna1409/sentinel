@@ -9,7 +9,7 @@
 
 </div>
 
-> **Stop 2 of 5 · SEE.** Once a machine can move, it has to see. This stop turns raw RGB and thermal frames into detections. Previous: [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot). Next: [finintel](https://github.com/aryankhanna1409/finintel). See [the whole loop](https://github.com/aryankhanna1409).
+> **Stop 2 of 5 · SEE.** Once a machine can move, it has to see. This stop turns raw RGB and thermal frames into detections. Previous: [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot). Next: [finintel](https://github.com/aryankhanna1409/side-quests/tree/main/finintel). See [the whole loop](https://github.com/aryankhanna1409).
 
 ---
 
